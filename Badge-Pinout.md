@@ -1,3 +1,5 @@
+The badge can be divided into 3 sections: Badge (the top part), Arduino Pro Mini clone (bottom right), and USB FTDI programmer (bottom left).
+
 ## Badge Pinout
 The top portion of the badge contains breakout headers for access to the arduino pins, as well as the raw power input. For more on powering the badge, see the section "[Powering the Badge](https://github.com/nolamakerfaire/2016-VIP-Badge/wiki/Powering-the-Badge)." 
 
