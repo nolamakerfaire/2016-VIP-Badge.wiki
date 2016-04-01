@@ -34,4 +34,6 @@ For more information on the Arduino Pro Mini clone, visit the SparkFun tutorial 
 ![](http://nolamakerfaire.com/wp-content/uploads/2016/04/apm_pinout-e1459530319175.png)
 
 ## USB FTDI Programmer Pinout
+The FTDI Programmer is a standard FTDI programmer and can be used in all 3.3v FTDI applications. The logic level used is 3.3v. There is a selector that can be used to choose the voltage provided to the VCC pin; for more information, see [https://github.com/nolamakerfaire/2016-VIP-Badge/wiki/Selecting-FTDI-Voltage](https://github.com/nolamakerfaire/2016-VIP-Badge/wiki/Selecting-FTDI-Voltage)
+
 ![](http://nolamakerfaire.com/wp-content/uploads/2016/04/ftdi_pinout.png)
