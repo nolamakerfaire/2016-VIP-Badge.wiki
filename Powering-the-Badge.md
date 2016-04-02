@@ -27,6 +27,8 @@ Second, use solder to bridge the left and center pads.
 
 ![](http://nolamakerfaire.com/wp-content/uploads/2016/04/bridge.png)
 
-* Connect FTDI VCC to the Raw power bus (this can be done by connecting to "+" or "raw")
+* Connect FTDI VCC to the Raw power bus (this can be done by soldering a wire between the USB FTDI Programmer's VCC pin to the badge's "+" or "raw")
+
+![](http://nolamakerfaire.com/wp-content/uploads/2016/04/jumper.png)
 
 Once modified, the 3.3v pin and the vcc pins (except for on the USB FTDI programmer) will supply 3.3v up to 150mA. The Raw power bus will supply 5v (I'm unsure how much current it will provide, 200mA to be safe. Whatever the USB bus maximum is, really). You can bypass these current limitations by just putting whatever battery or power supply you want directly on the Raw power bus "+" and "-" pins.
