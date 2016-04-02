@@ -16,7 +16,17 @@ The FTDI programmer appears to only provide about 50mA when using 3.3v. It is po
 
 To modify, you must follow these steps:
 * Cut the trace that ties the FTDI VCC pin to the Arduino VCC pin
-* Change the FTDI to select 5V
+
+![](http://nolamakerfaire.com/wp-content/uploads/2016/04/cut2.png) 
+
+* Change the USB FTDI Programmer to select 5V. First, cut the trace between the right and middle pads. 
+
+![](http://nolamakerfaire.com/wp-content/uploads/2016/04/cut.png)
+
+Second, use solder to bridge the left and center pads.
+
+![](http://nolamakerfaire.com/wp-content/uploads/2016/04/bridge.png)
+
 * Connect FTDI VCC to the Raw power bus (this can be done by connecting to "+" or "raw")
 
 Once modified, the 3.3v pin and the vcc pins (except for on the USB FTDI programmer) will supply 3.3v up to 150mA. The Raw power bus will supply 5v (I'm unsure how much current it will provide, 200mA to be safe. Whatever the USB bus maximum is, really). You can bypass these current limitations by just putting whatever battery or power supply you want directly on the Raw power bus "+" and "-" pins.
